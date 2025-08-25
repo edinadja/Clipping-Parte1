@@ -4,7 +4,7 @@ Este repositório contém uma ferramenta em desenvolvimento para extração de l
 A ideia central é automatizar a coleta de informações e disponibilizar resumos de forma prática e rápida.
 
 ## Observação Importante
-Uma parte do código (o que inicialmente utilizei como "código 2") não foi escrita por mim.  
+Uma parte do código não foi escrita por mim.  
 Infelizmente, não possuo a referência da autoria original, mas faço aqui este aviso para deixar claro que não reivindico a criação desse trecho específico.  
 A contribuição original serviu como base para que eu pudesse expandir e automatizar o processo.
 
